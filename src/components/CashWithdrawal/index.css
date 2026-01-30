@@ -1,0 +1,87 @@
+/* Write your CSS here */
+.app-container {
+  min-height: 100vh;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sub-container {
+  background-color: #150b3e;
+  padding: 30px;
+  border-radius: 12px;
+  width: 450px;
+  height: 550px;
+}
+
+.profile-container {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.profile-pic {
+  height: 48px;
+  width: 48px;
+  border-radius: 24px;
+  background-color: #c7d2fe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+}
+
+.profile-name {
+  color: #7c3aed;
+  font-size: 20px;
+  font-weight: bold;
+}
+.name {
+  color: #c7d2fe;
+  font-size: 28px;
+  font-weight: bold;
+}
+.balance-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.heading1 {
+  color: #585076;
+  font-size: 14px;
+}
+.rupee-container {
+  display: flex;
+  flex-direction: column;
+}
+.rupees {
+  color: #d4d2db;
+  font-size: 24px;
+}
+
+.inRupees {
+  color: #585076;
+  font-size: 12px;
+}
+
+.withdraw {
+  color: #d4d2db;
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.chooseSum {
+  color: #585076;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.denominations-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 0;
+  list-style-type: none;
+}
